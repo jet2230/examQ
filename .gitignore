@@ -12,4 +12,13 @@ users.json
 resources/
 # static/
 # exam_data/
-# quizzes.db - database is now tracked
+
+# Runtime data with user credentials - removed from history 2026-12-13, keep local only
+quizzes.db
+exam_server.db
+server.log
+server_current.log
+server_debug.log
+*.log
+logs/
+tokenrouter.tar.gz
